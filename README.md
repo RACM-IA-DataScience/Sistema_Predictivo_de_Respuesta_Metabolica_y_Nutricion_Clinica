@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Nutrición Clínica & IA: Respuesta Metabólica Predictiva" width="100%" />
+</p>
+
 # 🩺 Sistema Predictivo de Respuesta Metabólica y Nutrición Clínica
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
